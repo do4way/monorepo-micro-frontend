@@ -1,0 +1,36 @@
+.statContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.statItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+}
+
+.statLabel {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.statValue {
+  font-weight: 500;
+  color: var(--primary-color);
+  font-size: 1.125rem;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.userInfo p {
+  margin: 0;
+}
